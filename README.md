@@ -69,3 +69,4 @@ No, Saber is an After Effects plugin only. Render the effect from After Effects,
 Videocopilot Saber is a plugin developed by Video Copilot, and After Effects is a trademark of Adobe. All product names are acknowledged as property of their respective owners.
 
 <!-- m:fae86e887a -->
+
